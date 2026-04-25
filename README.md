@@ -1,2 +1,2 @@
 # Sistem-Transportasi-Online-Sederhana
-Membuat sebuah sistem OOP beserta class diagram tentang sistem transportasi online seperti Gojek. Grab atau Uber
+Membuat implementasi sistem OOP beserta class diagram tentang sistem transportasi online seperti Gojek. Grab atau Uber
